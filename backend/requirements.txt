@@ -1,5 +1,13 @@
-Django==4.2.9
-djangorestframework==3.14.0
-mysqlclient==2.2.1
-django-cors-headers==4.3.1
-python-dotenv==1.0.0
+# task-dependency-graph — backend dependencies
+#
+# Django is on the 5.2 LTS line (security support to April 2028). The previous
+# pin, 4.2.9, carried 43 advisories; 4.2 LTS itself reached end-of-life in
+# April 2026, so patching within 4.2 would have been a dead end.
+#
+# RUNTIME: Python 3.10+ (Django 5.2 drops 3.9).
+
+Django==5.2.16
+djangorestframework==3.17.1
+mysqlclient==2.2.8
+django-cors-headers==4.9.0
+python-dotenv==1.2.2

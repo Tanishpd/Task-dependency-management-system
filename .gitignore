@@ -24,3 +24,4 @@ db.sqlite3
 # Logs
 *.log
 *.sqlite3
+frontend/dist/
